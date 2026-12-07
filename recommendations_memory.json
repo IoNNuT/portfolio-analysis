@@ -1,16 +1,16 @@
 {
-  "week_date": "2026-11-30",
+  "week_date": "2026-12-07",
   "source": "Auto-exported recommendation memory snapshot. Durable copy of the ledger that survives an Actions cache eviction and re-seeds a fresh DB. Regenerated every run \u2014 do not hand-edit.",
   "recommendations": [
     {
       "ticker": "ADBE",
       "stance": "HOLD",
       "conviction": "medium",
-      "thesis": "Cheap growth, awaiting Dec 9 earnings",
-      "catalyst": "AI adoption lag debate",
+      "thesis": "Cheap growth, awaiting Dec9 earnings",
+      "catalyst": "Dec9 earnings high volatility risk",
       "stance_since": "2026-08-17",
-      "price": 234.79,
-      "pnl_pct": -5.39
+      "price": 218.6,
+      "pnl_pct": -11.92
     },
     {
       "ticker": "AMZN",
@@ -19,38 +19,38 @@
       "thesis": "AWS reacceleration, EPS growth intact",
       "catalyst": "AWS launches Office-rival apps",
       "stance_since": "2026-06-01",
-      "price": 254.12,
-      "pnl_pct": 6.97
+      "price": 254.52,
+      "pnl_pct": 7.14
     },
     {
       "ticker": "CRM",
       "stance": "HOLD",
       "conviction": "high",
       "thesis": "PEG cheap, buybacks, nearing 3% tier",
-      "catalyst": "Analyst target $282 implies upside",
+      "catalyst": "13% rev growth, stock down 30%",
       "stance_since": "2026-08-17",
-      "price": 198.21,
-      "pnl_pct": 15.65
+      "price": 180.23,
+      "pnl_pct": 5.16
     },
     {
       "ticker": "IONQ",
       "stance": "SELL",
       "conviction": "medium",
       "thesis": "Quantum leader but downtrend deepens",
-      "catalyst": "Google quantum chip raises competition risk",
+      "catalyst": "UK win, +18% week, still down 21%",
       "stance_since": "2026-11-23",
-      "price": 24.97,
-      "pnl_pct": -36.58
+      "price": 30.99,
+      "pnl_pct": -21.29
     },
     {
       "ticker": "NVO",
       "stance": "SELL",
       "conviction": "medium",
       "thesis": "Patent cliff, Lilly GLP-1 threat",
-      "catalyst": "Price flip is broad-market, not fundamental",
+      "catalyst": "Wegovy pill mix shift supports guidance",
       "stance_since": "2026-10-19",
-      "price": 41.07,
-      "pnl_pct": 1.04
+      "price": 41.23,
+      "pnl_pct": 1.44
     },
     {
       "ticker": "UBER",
@@ -59,18 +59,18 @@
       "thesis": "Robotaxi optionality vs rising competition",
       "catalyst": "Waymo 47.9% empty miles weakens bear case",
       "stance_since": "2026-09-07",
-      "price": 66.63,
-      "pnl_pct": -12.18
+      "price": 64.56,
+      "pnl_pct": -14.91
     },
     {
       "ticker": "VST",
       "stance": "SELL",
       "conviction": "low",
       "thesis": "Impairment weakens power-demand thesis",
-      "catalyst": "No near-term catalyst",
+      "catalyst": "BMO cuts target but sees 47% upside",
       "stance_since": "2026-11-16",
-      "price": 122.65,
-      "pnl_pct": -18.61
+      "price": 129.05,
+      "pnl_pct": -14.36
     }
   ]
 }
